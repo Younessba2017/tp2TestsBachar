@@ -9,10 +9,7 @@ public class Test1 {
                 .temperature(0.7)
                 .build();
 
-        String reponse = modele.chat("Bonjour, je m’appelle Youness Bachar.");
-        System.out.println(reponse);
-
-        reponse = modele.chat("Comment est-ce que je m’appelle ?");
+        String reponse = modele.chat("Comment s'appelle le chat de Pierre ?");
         System.out.println(reponse);
     }
 }

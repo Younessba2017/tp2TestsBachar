@@ -1,6 +1,6 @@
 package ma.emsi.bachar;
 
-import dev.langchain4j.model.embedding.onnx.bgesmallenv15.BgeSmallEnV15EmbeddingModel;
+// import dev.langchain4j.model.embedding.onnx.bgesmallenv15.BgeSmallEnV15EmbeddingModel;
 import dev.langchain4j.store.embedding.CosineSimilarity;
 import dev.langchain4j.model.google.genai.GoogleGenAiEmbeddingModel;
 import java.time.Duration;
