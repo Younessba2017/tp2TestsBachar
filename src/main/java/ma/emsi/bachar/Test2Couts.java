@@ -10,7 +10,7 @@ public class Test2Couts {
                 .modelName("gemini-3.5-flash-lite")
                 .temperature(0.7)
                 .build();
-        ChatResponse reponse = modele.chat(UserMessage.from("Quelle est la capitale du Maroc ?"));
+        ChatResponse reponse = modele.chat(UserMessage.from("Je dois partir dans 2 jours à Paris, j'y resterai 3 jours. Est-ce que je dois mettre un parapluie dans mes valises ?"));
 
         int tokensEntree = reponse.tokenUsage().inputTokenCount();
         int tokensSortie = reponse.tokenUsage().outputTokenCount();
