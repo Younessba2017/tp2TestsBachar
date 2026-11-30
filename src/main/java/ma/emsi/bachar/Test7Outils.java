@@ -11,6 +11,8 @@ public class Test7Outils {
                 .apiKey(System.getenv("GEMINI_KEY"))
                 .modelName("gemini-3.5-flash")
                 .temperature(0.3)
+                .logRequests(true)
+                .logResponses(true)
                 .build();
         Assistant assistant = AiServices.builder(Assistant.class)
                 .chatModel(model)
